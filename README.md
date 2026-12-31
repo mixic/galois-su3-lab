@@ -1,5 +1,11 @@
 # galois-su3-lab
 
+[![GNU GPL v3](https://img.shields.io/badge/License-GNU%20GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![GitHub repository](https://img.shields.io/badge/GitHub-mixic%2Fgalois--su3--lab-181717?logo=github)](https://github.com/mixic/galois-su3-lab)
+[![GitHub stars](https://img.shields.io/github/stars/mixic/galois-su3-lab?style=social)](https://github.com/mixic/galois-su3-lab/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/mixic/galois-su3-lab?style=social)](https://github.com/mixic/galois-su3-lab/forks)
+[![GitHub issues](https://img.shields.io/github/issues/mixic/galois-su3-lab)](https://github.com/mixic/galois-su3-lab/issues)
+
 > Exploratory computational framework connecting finite groups (incl. Galois groups) with SU(3) Lie groups: finite subgroup embeddings, SU(3) lattice gauge theory quantum circuits, and Galois-permutation-group QKD simulation.
 
 **galois-su3-lab** is an exploratory research project that maps concrete,
@@ -115,4 +121,4 @@ galois-su3-lab/
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GNU General Public License v3.0 or later. See [LICENSE](LICENSE).

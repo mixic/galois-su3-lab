@@ -7,7 +7,7 @@ name = "galois-su3-lab"
 version = "0.1.0"
 description = "Exploratory framework connecting finite groups (incl. Galois groups) with SU(3) Lie groups."
 readme = "README.md"
-license = {text = "MIT"}
+license = "GPL-3.0-or-later"
 requires-python = ">=3.10"
 dependencies = [
     "numpy>=1.24",
