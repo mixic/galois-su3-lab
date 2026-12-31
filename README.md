@@ -44,6 +44,48 @@ red, green, or blue. The physical requirement is that observable hadrons are
 color-neutral: a baryon combines one red, one green, and one blue quark,
 while a meson combines a color with its corresponding anticolor.
 
+## QCD theory diagrams
+
+### QED versus QCD
+
+![QED photon and QCD gluon comparison](docs/images/qed_vs_qcd.png)
+
+QED uses electric charge and a neutral photon. QCD uses three SU(3) color
+labels and eight gluon generators; gluons carry color-anticolor charge and
+can interact with other gluons.
+
+### RGB color charge
+
+![RGB color charge and color-neutral hadrons](docs/images/rgb_color_charge.png)
+
+Red, green, and blue are mathematical labels for the three quark color
+states. A baryon combines R+G+B, while a meson combines a color with its
+corresponding anticolor.
+
+### Confinement potential
+
+![Quark-antiquark confinement potential](docs/images/confinement_potential.png)
+
+The short-distance part is Coulomb-like. At long distance, the potential
+grows approximately linearly, `V(r) ~ σr`, because the color field forms a
+narrow flux tube.
+
+### String stretching and breaking
+
+![Hard collision, stretched string, and string breaking](docs/images/string_breaking.png)
+
+A hard collision transfers momentum to a colored parton. Stretching the
+flux tube stores energy. When enough energy is available, the string breaks
+and creates a new quark-antiquark pair.
+
+### Particle jet
+
+![Particle jet shower and hadronization](docs/images/particle_jet.png)
+
+A particle jet is a collimated spray of many hadrons produced by a parton
+shower, repeated string breaking, and hadronization. It is not one
+fundamental particle.
+
 ## Three Routes
 
 | Route | Status | What it verifies |
