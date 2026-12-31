@@ -13,9 +13,21 @@
 #
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
-"""Route Two: SU(3) lattice circuit stubs."""
+"""Route Two: minimal 2x2 SU(3) lattice circuit prototype."""
 
-from .circuits import build_lattice_circuit
+from .circuits import (
+    build_minimal_trotter_circuit,
+    build_trotter_step,
+    run_v02_validation,
+)
+from .electric_basis import generate_basis_states
+from .plaquette import precompute_plaquette_matrix_elements
 
-__all__ = ["build_lattice_circuit"]
+__all__ = [
+    "build_minimal_trotter_circuit",
+    "build_trotter_step",
+    "generate_basis_states",
+    "precompute_plaquette_matrix_elements",
+    "run_v02_validation",
+]
 

@@ -23,5 +23,5 @@ def run_bb84_galois() -> object:
     report eavesdropping/error statistics, following the Galois-QKD
     reference planned for docs/theory.md.
     """
-    raise NotImplementedError("Route Three: see docs/theory.md")
+    raise NotImplementedError("Route Three: see docs/theory.md §8")
 

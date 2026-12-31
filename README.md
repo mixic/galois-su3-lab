@@ -17,6 +17,33 @@ Galois theory.
 
 **Status:** `v0.1 — Route One implemented; Routes Two & Three stubbed`
 
+## Quantum Chromodynamics
+
+Quantum Chromodynamics (QCD) is the quantum field theory of the strong
+interaction. It is analogous in structure to Quantum Electrodynamics (QED),
+but the charge is different.
+
+In QED, electric charge is the source of the electromagnetic force. A particle
+can have positive or negative electric charge, or be neutral. Photons are the
+force carriers of electromagnetism: they communicate the electromagnetic
+interaction and are also the particles of light used in optical communication.
+Photons themselves are electrically neutral.
+
+In QCD, the strong charge is called **color charge**. It has three labels,
+conventionally called **red**, **green**, and **blue** (RGB). These names do
+not mean visible colors. They are mathematical labels for the three states of
+the SU(3) color symmetry. Antiquarks carry the corresponding anti-red,
+anti-green, and anti-blue charges. Gluons are the strong-force carriers;
+unlike photons, gluons carry color-anticolor charge and can interact with
+other gluons.
+
+The name **chromodynamics** comes from the Greek *chroma*, meaning color,
+plus dynamics, meaning motion or interaction. “Chromatic” is therefore a
+historical analogy to the three color labels, not a claim that quarks glow in
+red, green, or blue. The physical requirement is that observable hadrons are
+color-neutral: a baryon combines one red, one green, and one blue quark,
+while a meson combines a color with its corresponding anticolor.
+
 ## Three Routes
 
 | Route | Status | What it verifies |
